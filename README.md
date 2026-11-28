@@ -1,6 +1,6 @@
 # 💫 About Me:
 **I'm currently working on**<br>- Data Analytics projects and Power BI dashboards.<br>- Exploring AI tools and frontend development.<br><br>**I'm looking to collaborate on**<br>- Data Analytics, AI, and Web Development projects.<br><br>**I'm looking for help with**<br>- SQL, Python, AI, and frontend development.<br><br>**I'm currently learning**<br>- SQL, Python, Power BI, Frontend Development, and AI tools.<br><br>**Ask me about**<br>- Data Analytics, Business, Technology, and AI.<br><br>**Fun fact**<br>- Big dreams, curious mind, and always building something new.
-
+ 
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bayram_6.5) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/BAYRAMBAY BAKBERGENOV) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Bayrambay Bakbergenov) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bayramudea@gmail.com) 
